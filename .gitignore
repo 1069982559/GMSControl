@@ -1,0 +1,29 @@
+# Android编译输出
+build/
+build_*/
+*.apk
+*.ap_
+*.dex
+*.class
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# 密钥文件
+*.jks
+*.keystore
+debug.keystore
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# 临时文件
+*.log
+*.tmp
+*~
+
+# 保留必要的文件
+!QuickToggle/res/

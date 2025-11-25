@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GMS控制</string>
+    <string name="gms_settings_title">Google移动服务</string>
+    <string name="gms_settings_summary">启用或禁用Google服务</string>
+    
+    <string name="gms_switch_title">启用GMS</string>
+    <string name="gms_status_enabled">已启用</string>
+    <string name="gms_status_disabled">已禁用</string>
+    
+    <string name="gms_description">Google移动服务(GMS)包含Google Play服务、Google Play商店和相关服务。\n\n禁用后可以减少后台运行和电量消耗，但会影响依赖Google服务的应用。</string>
+    
+    <string name="gms_warning">⚠️ 警告：禁用GMS可能导致部分应用无法正常使用，且会影响设备安全更新。</string>
+    
+    <string name="enable_gms_title">启用GMS</string>
+    <string name="enable_gms_message">启用Google移动服务后，相关应用将可以正常使用。
+
+确定要启用吗？</string>
+    
+    <string name="disable_gms_title">禁用GMS</string>
+    <string name="disable_gms_message">禁用Google移动服务后，依赖Google服务的应用可能无法正常使用。
+
+确定要禁用吗？</string>
+    
+    <string name="enabling_gms">正在启用GMS...</string>
+    <string name="disabling_gms">正在禁用GMS...</string>
+    <string name="processing_package">正在处理: %s</string>
+    
+    <string name="gms_toggle_failed">操作失败，请检查系统权限</string>
+    
+    <string name="reboot_required_title">需要重启</string>
+    <string name="reboot_required_message">更改将在重启后完全生效。是否立即重启设备？</string>
+    <string name="reboot_now">立即重启</string>
+    <string name="reboot_later">稍后重启</string>
+    
+    <!-- 应用管理 -->
+    <string name="manage_apps_button">管理其他应用</string>
+    <string name="manage_apps_title">选择要一并禁用的应用</string>
+    <string name="manage_apps_description">禁用GMS时，将同时禁用这些应用</string>
+    <string name="search_apps_hint">搜索应用名称或包名...</string>
+    <string name="save_and_return">保存并返回</string>
+    <string name="apps_saved">应用列表已保存</string>
+    <string name="processing_custom_app">正在处理自定义应用: %s</string>
+    
+    <!-- 快速设置磁贴 -->
+    <string name="gms_quick_tile_label">GMS开关</string>
+    <string name="gms_enabled_toast">GMS已启用</string>
+    <string name="gms_disabled_toast">GMS已禁用</string>
+</resources>

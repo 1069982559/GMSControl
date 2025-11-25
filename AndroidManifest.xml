@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.android.gmscontrol">
+
+    <!-- SDK版本要求 -->
+    <uses-sdk
+        android:minSdkVersion="31"
+        android:targetSdkVersion="33" />
+
+    <!-- 普通权限 -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" />
+
+    <application
+        android:label="@string/app_name"
+        android:allowBackup="true"
+        android:icon="@drawable/ic_launcher">
+        
+        <!-- GMS设置Activity -->
+        <activity android:name=".GMSSettingsActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@android:style/Theme.DeviceDefault.Settings">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- 应用管理Activity -->
+        <activity android:name=".AppManagerActivity"
+            android:exported="false"
+            android:label="@string/manage_apps_title"
+            android:theme="@android:style/Theme.DeviceDefault.Settings" />
+
+        <!-- 快速设置磁贴服务 -->
+        <service
+            android:name=".GMSQuickTileService"
+            android:icon="@drawable/ic_tile_gms"
+            android:label="@string/gms_quick_tile_label"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+        </service>
+
+    </application>
+</manifest>

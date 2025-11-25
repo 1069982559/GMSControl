@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- 背景圆形 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,24m-22,0a22,22 0,1 1,44 0a22,22 0,1 1,-44 0" />
+    <!-- Google Play风格的多彩三角形 -->
+    <path
+        android:fillColor="#4285F4"
+        android:pathData="M12,12v24l18,-12L12,12z" />
+    <path
+        android:fillColor="#34A853"
+        android:pathData="M30,24l-7,7L12,36l18,-12z" />
+    <path
+        android:fillColor="#FBBC04"
+        android:pathData="M30,24l9,-9l-5,-5L30,24z" />
+    <path
+        android:fillColor="#EA4335"
+        android:pathData="M30,24l9,9l-16,3L30,24z" />
+</vector>
